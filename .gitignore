@@ -1,0 +1,12 @@
+data/*
+.env
+__pycache__/
+*.session
+*.session-journal
+*.pkl
+test*.py
+errors.txt
+service_account.json
+to_be_copied
+media
+assets/*

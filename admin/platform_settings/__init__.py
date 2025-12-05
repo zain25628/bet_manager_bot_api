@@ -1,0 +1,4 @@
+from admin.platform_settings.platform_settings import platform_settings_handler
+from admin.platform_settings.add_platform import add_platform_handler
+from admin.platform_settings.remove_platform import remove_platform_handler
+from admin.platform_settings.update_platform import update_platform_handler 
